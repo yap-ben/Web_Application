@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ben Cyron Francis L. Yap - Personal Profile</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #253247;
+      background: #edf3f8;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: clamp(16px, 3vw, 40px);
+      background:
+        radial-gradient(ellipse at 10% 0%, #dcecf7 0, transparent 38%),
+        #edf3f8;
+    }
+
+    .resume {
+      width: min(100%, 1160px);
+      min-height: calc(100vh - clamp(32px, 6vw, 80px));
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 64px);
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid #e1e9f0;
+      border-top: 6px solid #3383a8;
+      border-radius: 18px;
+      box-shadow: 0 18px 55px rgba(35, 57, 78, 0.1);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 4vw, 42px);
+      margin-bottom: clamp(32px, 5vw, 54px);
+      padding-bottom: clamp(24px, 4vw, 40px);
+      border-bottom: 1px solid #e7edf2;
+    }
+
+    img {
+      flex: 0 0 auto;
+      width: clamp(96px, 13vw, 148px);
+      aspect-ratio: 1;
+      border: 4px solid #e3f0f6;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .header p {
+      margin: 10px 0 0;
+      color: #607187;
+      font-size: clamp(15px, 1.6vw, 18px);
+      letter-spacing: 0.02em;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+      gap: clamp(32px, 6vw, 76px);
+    }
+
+    .left,
+    .right {
+      min-width: 0;
+    }
+
+    h1 {
+      margin: 0;
+      color: #17283e;
+      font-size: clamp(25px, 4vw, 38px);
+      letter-spacing: -0.035em;
+      line-height: 1.15;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      padding-top: 16px;
+      border-top: 1px solid #e7edf2;
+      color: #3383a8;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .left h2:not(:first-child),
+    .right h2:not(:first-child) {
+      margin-top: 28px;
+    }
+
+    p,
+    li {
+      color: #53647a;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      padding-left: 3px;
+    }
+
+    li::marker {
+      color: #67a8c4;
+    }
+
+    a {
+      color: #26789e;
+      text-decoration: none;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 680px) {
+      body {
+        padding: 12px;
+      }
+
+      .resume {
+        min-height: calc(100vh - 24px);
+        padding: 28px 22px;
+        border-radius: 14px;
+      }
+
+      .columns {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+    }
+
+    @media (max-width: 440px) {
+      .header {
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      img {
+        width: 76px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume">
+    <div class="header">
+      <img src="profile.jpg" alt="Ben Cyron Francis L. Yap">
+      <div>
+        <h1>BEN CYRON FRANCIS L. YAP</h1>
+        <p>
+          Bachelor of Science in Information Technology - III<br>
+			Web Systems & Technology
+        </p>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="left">
+        <h2>Skills</h2>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>Figma & Canva</li>
+        <li>Docs & Sheets</li>
+        <li>Data Encoding</li>
+      </ul>
+			
+			<h2>Interests</h2>
+      <ul>
+        <li>Web & App Design</li>
+        <li>Digital Tools</li>
+        <li>Tech Support</li>
+        <li>Automation</li>
+      </ul>
+
+
+        <h2>Hobbies</h2>
+        <ul>
+          <li>Playing Pickleball</li>
+          <li>Traveling</li>
+			    <li>Gaming</li>
+        </ul>
+
+
+      </div>
+
+      <div class="right">
+            <h2>About Me</h2>
+      <p>
+        Hello! My name is Ben. I am 24 years old and currently a 3rd-year BS in Information Technology student at Colegio de Santa Rita de San Carlos. I enjoy exploring practical tech tools, designing clean layouts, and learning how digital systems work.
+      </p>
+
+      <h2>Education</h2>
+      <p>
+        <strong>BSIT</strong><br>
+        Colegio de Santa Rita de San Carlos
+        (2024 – Present) <br>
+        Expected graduation: 2028
+      </p>
+
+         <h2>Career Goals</h2>
+      <p>
+        <strong>Plan A:</strong> Look for opportunities to expand my skills and apply for entry-level IT, technical support, or data-related roles where I can keep growing professionally.
+      </p>
+      <p>
+        <strong>Plan B:</strong> Pass the Civil Service Examination and apply for government hiring to secure a stable, regular public service position.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="#">benyap@csr-scc.edu.ph</a><br>
+        GitHub: <a href="#">github.com/yap-ben</a>
+      </p>
+      
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
